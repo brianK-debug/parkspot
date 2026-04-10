@@ -1,0 +1,1192 @@
+[{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bd9"
+  },
+  "location": {
+    "address": "04 Ziya Gökalp Yol Kenarı Otopark",
+    "lat": 38.432585,
+    "lng": 27.14668,
+    "ufid": "NEDAP-TR-IZM-004",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": false,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": false,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 93.22,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:53.925Z"
+  },
+  "status": "available",
+  "total_spaces": 59,
+  "vacant_spaces": 4
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bdb"
+  },
+  "location": {
+    "address": "06 1393 Sk. Yol Kenarı Otopark",
+    "lat": 38.432968,
+    "lng": 27.145272,
+    "ufid": "NEDAP-TR-IZM-006",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 21:00",
+      "wednesday": "07:00 – 21:00",
+      "saturday": "07:00 – 21:00",
+      "monday": "07:00 – 21:00",
+      "sunday": "07:00 – 21:00",
+      "friday": "07:00 – 21:00",
+      "thursday": "07:00 – 21:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.052Z"
+  },
+  "status": "full",
+  "total_spaces": 61,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bdd"
+  },
+  "location": {
+    "address": "24 Kordon 4 (Batı) Yol Kenarı Otopark",
+    "lat": 38.431533,
+    "lng": 27.135927,
+    "ufid": "NEDAP-TR-IZM-024",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": false,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": false,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.053Z"
+  },
+  "status": "full",
+  "total_spaces": 67,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bdf"
+  },
+  "location": {
+    "address": "05 Ali Cetinkaya Yol Kenarı Otopark",
+    "lat": 38.433452,
+    "lng": 27.1475,
+    "ufid": "NEDAP-TR-IZM-005",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 21:00",
+      "wednesday": "07:00 – 21:00",
+      "saturday": "07:00 – 21:00",
+      "monday": "07:00 – 21:00",
+      "sunday": "07:00 – 21:00",
+      "friday": "07:00 – 21:00",
+      "thursday": "07:00 – 21:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 96.43,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.054Z"
+  },
+  "status": "available",
+  "total_spaces": 28,
+  "vacant_spaces": 1
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393be1"
+  },
+  "location": {
+    "address": "32 Çocuk Hastanesi",
+    "lat": 38.427586,
+    "lng": 27.139313,
+    "ufid": "NEDAP-TR-IZM-032",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": false,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": false,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.055Z"
+  },
+  "status": "full",
+  "total_spaces": 16,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393be3"
+  },
+  "location": {
+    "address": "08 Vasif Cinar Yol Kenarı Otopark",
+    "lat": 38.430783,
+    "lng": 27.138697,
+    "ufid": "NEDAP-TR-IZM-008",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.055Z"
+  },
+  "status": "full",
+  "total_spaces": 83,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393be5"
+  },
+  "location": {
+    "address": "34 Sabanci Kültür Merekezi",
+    "lat": 38.414551,
+    "lng": 27.122476,
+    "ufid": "NEDAP-TR-IZM-034",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": false,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": true,
+      "trainStation": true,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": false,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 87.8,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.056Z"
+  },
+  "status": "available",
+  "total_spaces": 41,
+  "vacant_spaces": 5
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393be7"
+  },
+  "location": {
+    "address": "33 Hürriyet Bulvarı",
+    "lat": 38.424774,
+    "lng": 27.141169,
+    "ufid": "NEDAP-TR-IZM-033",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": true,
+      "trainStation": true,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 92.5,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.057Z"
+  },
+  "status": "available",
+  "total_spaces": 40,
+  "vacant_spaces": 3
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393be9"
+  },
+  "location": {
+    "address": "01 1486 Sk. Yol Kenarı Otopark",
+    "lat": 38.434405,
+    "lng": 27.148209,
+    "ufid": "NEDAP-TR-IZM-001",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 21:00",
+      "wednesday": "07:00 – 21:00",
+      "saturday": "07:00 – 21:00",
+      "monday": "07:00 – 21:00",
+      "sunday": "07:00 – 21:00",
+      "friday": "07:00 – 21:00",
+      "thursday": "07:00 – 21:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.059Z"
+  },
+  "status": "full",
+  "total_spaces": 19,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393beb"
+  },
+  "location": {
+    "address": "02 Tekel Yol Kenarı Otopark",
+    "lat": 38.434148,
+    "lng": 27.149249,
+    "ufid": "NEDAP-TR-IZM-002",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 21:00",
+      "wednesday": "07:00 – 21:00",
+      "saturday": "07:00 – 21:00",
+      "monday": "07:00 – 21:00",
+      "sunday": "07:00 – 21:00",
+      "friday": "07:00 – 21:00",
+      "thursday": "07:00 – 21:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.060Z"
+  },
+  "status": "full",
+  "total_spaces": 72,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bed"
+  },
+  "location": {
+    "address": "14 Plevne Bul. Yol Kenarı Otopark",
+    "lat": 38.431993,
+    "lng": 27.141187,
+    "ufid": "NEDAP-TR-IZM-014",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 99.09,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.060Z"
+  },
+  "status": "available",
+  "total_spaces": 110,
+  "vacant_spaces": 1
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bef"
+  },
+  "location": {
+    "address": "07 26. Agustos Yol Kenarı Otopark",
+    "lat": 38.431421,
+    "lng": 27.144755,
+    "ufid": "NEDAP-TR-IZM-007",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 21:00",
+      "wednesday": "07:00 – 21:00",
+      "saturday": "07:00 – 21:00",
+      "monday": "07:00 – 21:00",
+      "sunday": "07:00 – 21:00",
+      "friday": "07:00 – 21:00",
+      "thursday": "07:00 – 21:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.061Z"
+  },
+  "status": "full",
+  "total_spaces": 14,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bf1"
+  },
+  "location": {
+    "address": "31 Şair Eşref Bulvarı",
+    "lat": 38.43605,
+    "lng": 27.146689,
+    "ufid": "NEDAP-TR-IZM-031",
+    "type": "OnStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "tuesday": "07:00 – 22:00",
+      "wednesday": "07:00 – 22:00",
+      "saturday": "07:00 – 22:00",
+      "monday": "07:00 – 22:00",
+      "sunday": "07:00 – 22:00",
+      "friday": "07:00 – 22:00",
+      "thursday": "07:00 – 22:00"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": false,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": true,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": false,
+    "entrances": [],
+    "exits": []
+  },
+  "occupancy_rate": 98.18,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.064Z"
+  },
+  "status": "available",
+  "total_spaces": 55,
+  "vacant_spaces": 1
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bf3"
+  },
+  "location": {
+    "address": "Konak Katlı Otopark",
+    "lat": 38.415959,
+    "lng": 27.129392,
+    "ufid": "CPS-TR-IZM-M1-01",
+    "type": "OffStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "saturday": "–",
+      "wednesday": "–",
+      "tuesday": "–",
+      "monday": "–",
+      "sunday": "–",
+      "friday": "–",
+      "thursday": "–"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": true,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": true,
+      "trainStation": false,
+      "busStation": true,
+      "tramStation": false
+    },
+    "accessibility": {
+      "lpgAllowed": false,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": true,
+    "entrances": [
+      {
+        "lat": 38.415959,
+        "name": "Konak Katlı Otopark",
+        "lng": 27.129392
+      }
+    ],
+    "exits": []
+  },
+  "occupancy_rate": 25.56,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.066Z"
+  },
+  "status": "available",
+  "total_spaces": 888,
+  "vacant_spaces": 661
+},
+{
+  "_id": {
+    "$oid": "69b01a3e3f226111d4393bf5"
+  },
+  "location": {
+    "address": "Alsancak Yeraltı Otopark",
+    "lat": 38.433917,
+    "lng": 27.147419,
+    "ufid": "CPS-TR-IZM-M2-02",
+    "type": "OffStreet",
+    "provider": "İZELMAN A.Ş",
+    "openingHours": {
+      "saturday": "–",
+      "wednesday": "–",
+      "tuesday": "–",
+      "monday": "–",
+      "sunday": "–",
+      "friday": "–",
+      "thursday": "–"
+    },
+    "payment": {
+      "cash": true,
+      "card": false,
+      "sms": false
+    },
+    "accessories": {
+      "covered": false,
+      "barrier": true,
+      "cctv": false
+    },
+    "poi": {
+      "metroStation": false,
+      "trainStation": true,
+      "busStation": true,
+      "tramStation": true
+    },
+    "accessibility": {
+      "lpgAllowed": false,
+      "disabled": true,
+      "maxLength": 400,
+      "maxHeight": 0,
+      "maxWidth": 250
+    },
+    "isPaid": true,
+    "nonstop": true,
+    "entrances": [
+      {
+        "lat": 38.433917,
+        "name": "Alsancak Yeraltı Otopark",
+        "lng": 27.147419
+      }
+    ],
+    "exits": []
+  },
+  "occupancy_rate": 100,
+  "recent_update": {
+    "$date": "2026-03-10T13:18:54.068Z"
+  },
+  "status": "full",
+  "total_spaces": 133,
+  "vacant_spaces": 0
+},
+{
+  "_id": {
+    "$oid": "69b0ccf27151e5c2dde4bd40"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:01:22.859Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0cdeb7151e5c2dde4bd41"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:05:31.898Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0ce147151e5c2dde4bd42"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:06:12.319Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0ce317151e5c2dde4bd43"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:06:41.006Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0d2153afe96bded54a8e4"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:23:17.068Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0d2153afe96bded54a8e5"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T02:23:17.345Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0d7b63afe96bded54a8e6"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:47:18.816Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0d7b73afe96bded54a8e7"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T02:47:19.060Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0da8b3afe96bded54a8e8"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T02:59:23.860Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0da8c3afe96bded54a8e9"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T02:59:24.147Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0db143afe96bded54a8ea"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:01:40.138Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0db143afe96bded54a8eb"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T03:01:40.339Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0dbb13afe96bded54a8ec"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:04:17.373Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0dbb13afe96bded54a8ed"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T03:04:17.560Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0dc5d3afe96bded54a8ee"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:07:09.980Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0dc5e3afe96bded54a8ef"
+  },
+  "location": {
+    "address": "İstiklal Avenue, Beyoğlu, Istanbul, Turkey",
+    "lat": 41.0339,
+    "lng": 28.9779
+  },
+  "total_spaces": 80,
+  "vacant_spaces": 80,
+  "occupancy_rate": 0,
+  "recent_update": {
+    "$date": "2026-03-11T03:07:10.214Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0dcd73afe96bded54a8f0"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:09:11.373Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0df103afe96bded54a8f2"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:18:40.264Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0df463afe96bded54a8f4"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:19:34.353Z"
+  },
+  "status": "available"
+},
+{
+  "_id": {
+    "$oid": "69b0df773afe96bded54a8f6"
+  },
+  "location": {
+    "address": "123 Main St",
+    "lat": 51.5,
+    "lng": -0.1
+  },
+  "total_spaces": 100,
+  "vacant_spaces": 45,
+  "occupancy_rate": 55,
+  "recent_update": {
+    "$date": "2026-03-11T03:20:23.908Z"
+  },
+  "status": "available"
+}]

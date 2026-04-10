@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "69b0f055ad29f311b81685d3"
+  },
+  "username": "johndoe",
+  "email": "john@example.com",
+  "password": "$2b$12$2FdeHFZ69tIcy2T1zdHWVum6AbvCERYx0rATpr8jYuPU23XnSlpj.",
+  "role": "admin",
+  "saved_locations": [],
+  "alerts": []
+},
+{
+  "_id": {
+    "$oid": "69b0f055ad29f311b81685d4"
+  },
+  "username": "elliemichaels",
+  "email": "ellie@example.com",
+  "password": "$2b$12$74Rp/5Nj83SpKwAF.tEAu.fVvHAuCBPwEhZ/XpZbPnUAbgNuyec1q",
+  "role": "user",
+  "saved_locations": [
+    {
+      "name": "Work",
+      "location": {
+        "address": "04 Ziya Gökalp Yol Kenarı Otopark",
+        "lat": -1.286389,
+        "lng": 36.817223
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "parking_id": "69b01a3e3f226111d4393bd9",
+      "threshold": 5
+    }
+  ]
+}]
